@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google One — Paket &amp; Harga</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f8f9fa;
+    color: #202124;
+    line-height: 1.6;
+  }
+  header {
+    background: #fff;
+    border-bottom: 1px solid #dadce0;
+    padding: 48px 20px 32px;
+    text-align: center;
+  }
+  header .logo { font-size: 15px; color: #5f6368; letter-spacing: .4px; }
+  header h1 { font-size: 36px; font-weight: 500; margin: 8px 0 10px; }
+  header h1 span { color: #1a73e8; }
+  header p { color: #5f6368; max-width: 640px; margin: 0 auto; font-size: 16px; }
+  .note {
+    max-width: 1080px;
+    margin: 24px auto 0;
+    padding: 0 20px;
+    color: #5f6368;
+    font-size: 14px;
+    text-align: center;
+  }
+  .plans {
+    max-width: 1180px;
+    margin: 28px auto 16px;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid #dadce0;
+    border-radius: 16px;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+  .card.highlight { border: 2px solid #1a73e8; }
+  .badge {
+    position: absolute;
+    top: -12px;
+    left: 24px;
+    background: #1a73e8;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 12px;
+    border-radius: 999px;
+  }
+  .card h2 { font-size: 20px; font-weight: 500; }
+  .storage { font-size: 40px; font-weight: 500; margin: 12px 0 2px; }
+  .storage small { font-size: 18px; color: #5f6368; }
+  .price { font-size: 18px; margin-bottom: 16px; }
+  .price b { font-size: 24px; }
+  .price span { color: #5f6368; font-size: 14px; }
+  .card ul { list-style: none; margin-bottom: 24px; flex: 1; }
+  .card li {
+    padding: 7px 0 7px 28px;
+    position: relative;
+    font-size: 14.5px;
+    color: #3c4043;
+  }
+  .card li::before {
+    content: "✓";
+    position: absolute;
+    left: 2px;
+    color: #1a73e8;
+    font-weight: 700;
+  }
+  .btn {
+    display: block;
+    text-align: center;
+    background: #1a73e8;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 999px;
+  }
+  .btn:hover { background: #1765cc; }
+  .btn.ghost { background: #fff; color: #1a73e8; border: 1px solid #dadce0; }
+  .btn.ghost:hover { background: #f6fafe; }
+  footer {
+    max-width: 1080px;
+    margin: 8px auto 40px;
+    padding: 0 20px;
+    color: #5f6368;
+    font-size: 13px;
+    text-align: center;
+  }
+  footer a { color: #1a73e8; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Google One</div>
+  <h1>Paket &amp; Harga <span>Penyimpanan Cloud</span></h1>
+  <p>Pilih paket Google One yang cocok untukmu. Semua akun Google mendapatkan penyimpanan hingga 15 GB gratis. Batalkan kapan saja.</p>
+</header>
+
+<p class="note">Harga di bawah ini adalah harga bulanan (USD). Paket tahunan hemat hingga 16%.</p>
+
+<main class="plans">
+
+  <section class="card">
+    <h2>15 GB</h2>
+    <div class="storage">15 <small>GB</small></div>
+    <p class="price"><b>Gratis</b></p>
+    <ul>
+      <li>15 GB penyimpanan</li>
+      <li>Untuk Google Foto, Drive &amp; Gmail</li>
+      <li>Termasuk di setiap akun Google</li>
+    </ul>
+    <a class="btn ghost" href="https://one.google.com/about/plans">Lihat Paket</a>
+  </section>
+
+  <section class="card highlight">
+    <span class="badge">Direkomendasikan</span>
+    <h2>Basic</h2>
+    <div class="storage">100 <small>GB</small></div>
+    <p class="price"><b>$1,99</b><span>/bulan</span></p>
+    <ul>
+      <li>Berbagi penyimpanan dengan hingga 5 orang lain</li>
+      <li>100 GB total untuk Google Foto, Drive &amp; Gmail</li>
+    </ul>
+    <a class="btn" href="https://one.google.com/about/plans">Mulai</a>
+  </section>
+
+  <section class="card">
+    <h2>Google AI Plus</h2>
+    <div class="storage">2 <small>TB</small></div>
+    <p class="price"><b>$9,99</b><span>/bulan</span></p>
+    <ul>
+      <li>Berbagi penyimpanan dengan hingga 5 orang lain</li>
+      <li>2 TB total untuk Google Foto, Drive &amp; Gmail</li>
+      <li>Akses aplikasi Gemini dengan batas penggunaan 2x lipat, plus model Hydrogen</li>
+      <li>Google Flow dengan akses lebih ke model generatif canggih Google</li>
+      <li>Gemini di Gmail</li>
+      <li>Gemini Notebook dengan akses lebih</li>
+      <li>Lebih banyak benefit di seluruh Google</li>
+    </ul>
+    <a class="btn" href="https://one.google.com/about/plans">Mulai</a>
+  </section>
+
+  <section class="card">
+    <h2>Google AI Pro</h2>
+    <div class="storage">5 <small>TB</small></div>
+    <p class="price"><b>$19,99</b><span>/bulan</span></p>
+    <ul>
+      <li>Berbagi penyimpanan dengan hingga 5 orang lain</li>
+      <li>5 TB total untuk Google Foto, Drive &amp; Gmail</li>
+      <li>Akses aplikasi Gemini 4x lebih tinggi, plus model Gemini 4 Neon, Deep Research, dan lainnya</li>
+      <li>Google Flow dengan akses yang diperluas</li>
+      <li>Gemini di Gmail, Docs, Vids &amp; lainnya</li>
+      <li>Gemini Notebook dengan akses yang diperluas</li>
+      <li>YouTube Premium Lite · Individual</li>
+      <li>Google Home Premium · Standard</li>
+      <li>Lebih banyak benefit di seluruh Google</li>
+    </ul>
+    <a class="btn" href="https://one.google.com/about/plans">Mulai</a>
+  </section>
+
+</main>
+
+<footer>
+  Harga dalam USD dan dapat berubah. Batasan usia (18+), ketersediaan bahasa, dan batasan lain mungkin berlaku.
+  YouTube Premium Lite tidak tersedia bila kamu sudah berlangganan YouTube Premium atau YouTube Premium Lite.<br>
+  Sumber data: <a href="https://one.google.com/about/plans">Google One — Plans &amp; Pricing</a> (diakses 7 Des 2026).
+</footer>
+
+</body>
+</html>
